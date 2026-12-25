@@ -1,0 +1,13 @@
+name: test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install, send a file, watchdog, uninstall
+        shell: powershell
+        run: .\tests\smoke.ps1
