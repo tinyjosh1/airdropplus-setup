@@ -1,0 +1,14 @@
+# Local config, keys and secrets
+config.ini
+.env
+*.key
+*.pem
+
+# Downloads and output
+*.zip
+*.log
+/out/
+
+# OS files
+.DS_Store
+Thumbs.db
